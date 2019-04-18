@@ -2,4 +2,5 @@ Welcome to the cse-prac6-pm wiki!
 
 Other pages: 
 
+* [[Martin Jürgel|https://github.com/cse-2019/cse-prac6-pm/wiki/Martin-J%C3%BCrgel]]
 *
