@@ -11,4 +11,7 @@ I made a new branch. Then I changed in style.css line 5 background color from wh
 **Pull request link**
 https://github.com/cse-2019/cse-prac6-pm/pull/26
 
-Assigned: @Stopa
+**Assigned:** @Stopa
+
+**Issue link**
+https://github.com/cse-2019/cse-prac6-pm/issues/27
