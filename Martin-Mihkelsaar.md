@@ -4,7 +4,8 @@ ID #6 Change text colour to white
 I needed to change the text colour to white.  
 I did it by first creating a new branch for the fix, then editing style.css color: from #222" to "#fff" on line 4.  
 **Link to pull request:** https://github.com/cse-2019/cse-prac6-pm/pull/25  
-**Assigned:** @Stopa
+**Assigned:** @Stopa  
+**Issue link:** https://github.com/cse-2019/cse-prac6-pm/issues/28
 
 
 
