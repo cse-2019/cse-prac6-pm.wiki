@@ -4,3 +4,4 @@ Other pages:
 
 * [[Martin Jürgel|https://github.com/cse-2019/cse-prac6-pm/wiki/Martin-J%C3%BCrgel]]
 * [[Kerttu Talts|https://github.com/cse-2019/cse-prac6-pm/wiki/Kerttu-Talts]] 
+* [[Martin Mihkelsaar|https://github.com/cse-2019/cse-prac6-pm/wiki/Martin-Mihkelsaar]]
