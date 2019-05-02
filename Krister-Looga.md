@@ -1,4 +1,4 @@
-**Write about the issue you picked on your wiki page **
+**Write about the issue you picked on your wiki page**
 
 * Change text-decoration from "underline" to "none" in style.css (line 18)
 
