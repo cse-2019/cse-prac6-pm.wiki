@@ -9,3 +9,4 @@ Other pages:
 * [Krister Looga](https://github.com/cse-2019/cse-prac6-pm/wiki/Krister-Looga)
 * [Tanel Marran](https://github.com/cse-2019/cse-prac6-pm/wiki/Tanel-Marran)
 * [Ralf Tambets](https://github.com/cse-2019/cse-prac6-pm/wiki/Ralf-Tambets)
+* [Mattias Aksli](https://github.com/cse-2019/cse-prac6-pm/wiki/Mattias-Aksli)
