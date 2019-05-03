@@ -11,4 +11,4 @@ I added the required translations to the 4 cardinal directions in the same forma
 
 # What is the link of your pull request and who did you request to be the reviewer?
 Link: https://github.com/cse-2019/cse-prac6-pm/pull/31
-Reviewer: @Stopa
+Reviewer: Stepan Bolotnikov
