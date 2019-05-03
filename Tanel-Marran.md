@@ -11,5 +11,4 @@ To solve the issue I must add the proper Estonian translations to the following:
 I added the required translations to the 4 cardinal directions in the same format as the first few words in the file.
 
 ### What is the link of your pull request and who did you request to be the reviewer?
-Link: https://github.com/cse-2019/cse-prac6-pm/pull/31
-Reviewer: Stepan Bolotnikov
+Link: https://github.com/cse-2019/cse-prac6-pm/pull/31  Reviewer: Stepan Bolotnikov
