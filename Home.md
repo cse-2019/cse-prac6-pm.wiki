@@ -7,3 +7,4 @@ Other pages:
 * [[Martin Mihkelsaar|https://github.com/cse-2019/cse-prac6-pm/wiki/Martin-Mihkelsaar]]
 * [[Andry Kõre|https://github.com/cse-2019/cse-prac6-pm/wiki/Andry-K%C3%B5re]]
 * [Krister Looga](https://github.com/cse-2019/cse-prac6-pm/wiki/Krister-Looga)
+* [Tanel Marran](https://github.com/cse-2019/cse-prac6-pm/wiki/Tanel-Marran)
