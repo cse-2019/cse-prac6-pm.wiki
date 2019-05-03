@@ -1,5 +1,7 @@
 ### What is the ID and title of your issue?
-issue
+**ID:** #11
+
+**Title:** Fix logo URL
 
 ### What change was required of you and how did you do it?
 change
