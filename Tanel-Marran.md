@@ -6,3 +6,5 @@ To solve the issue I must add the proper Estonian translations to the following:
 * east
 * west
 
+# What change was required of you and how did you do it?
+I added the required translations to the 4 cardinal directions in the same format as the first few words in the file.
