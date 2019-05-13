@@ -11,3 +11,4 @@ Other pages:
 * [Ralf Tambets](https://github.com/cse-2019/cse-prac6-pm/wiki/Ralf-Tambets)
 * [Mattias Aksli](https://github.com/cse-2019/cse-prac6-pm/wiki/Mattias-Aksli)
 * [Laima Anna Dalbina](https://github.com/cse-2019/cse-prac6-pm/wiki/Laima-Anna-Dalbina)
+* [Rando Leppik](https://github.com/cse-2019/cse-prac6-pm/wiki/Rando-Leppik)
