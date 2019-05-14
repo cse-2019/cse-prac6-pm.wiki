@@ -8,8 +8,8 @@
 
 ##  **What I did**  
 ### Replaced:  
-* 
+* font-size: 1em;
 ### With:  
-* 
+* font-size: 1.5em;
 
 ## [Link to Pull Request]()
