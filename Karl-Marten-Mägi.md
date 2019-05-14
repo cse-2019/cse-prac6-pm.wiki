@@ -13,3 +13,5 @@
 * font-size: 1.5em;
 
 ## [Link to Pull Request](https://github.com/cse-2019/cse-prac6-pm/pull/40)
+
+I assigned Krister Looga
