@@ -13,3 +13,4 @@ Other pages:
 * [Laima Anna Dalbina](https://github.com/cse-2019/cse-prac6-pm/wiki/Laima-Anna-Dalbina)
 * [Rando Leppik](https://github.com/cse-2019/cse-prac6-pm/wiki/Rando-Leppik)
 * [Karl Marten Mägi](https://github.com/cse-2019/cse-prac6-pm/wiki/Karl-Marten-M%C3%A4gi)
+* [Erik Mukk](https://github.com/cse-2019/cse-prac6-pm/wiki/Erik-Mukk)
