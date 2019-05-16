@@ -9,3 +9,4 @@ The change required was to change the .button rule margin from "0" to "40px 0" i
 
 **Reviewer:** Stopa
 
+**Issue:** https://github.com/cse-2019/cse-prac6-pm/issues/61
