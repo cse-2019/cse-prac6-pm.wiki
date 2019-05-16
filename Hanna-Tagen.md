@@ -19,3 +19,5 @@ I just added the last line to this code:
 Assigned: Stopa
 
 [Pull request](https://github.com/cse-2019/cse-prac6-pm/pull/56)
+
+[Review issue #12 solution](https://github.com/cse-2019/cse-prac6-pm/issues/57)
