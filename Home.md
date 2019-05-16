@@ -16,3 +16,4 @@ Other pages:
 * [Erik Mukk](https://github.com/cse-2019/cse-prac6-pm/wiki/Erik-Mukk)
 * [Hendrik Šuvalov](https://github.com/cse-2019/cse-prac6-pm/wiki/Hendrik-%C5%A0uvalov)
 * [Teet Saar](https://github.com/cse-2019/cse-prac6-pm/wiki/Teet-Saar)
+* [Martti Kakk](https://github.com/cse-2019/cse-prac6-pm/wiki/Martti-Kakk)
