@@ -7,6 +7,7 @@ Title: Add border to logo
 I had to add a border to the CSS class .logo.
 
 I just added the last line to this code:
+
 `.logo {`
 
     `display: block;`
