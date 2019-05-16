@@ -9,15 +9,10 @@ I had to add a border to the CSS class .logo.
 I just added the last line to this code:
 
 `.logo {`
-
     `display: block;`
-
     `width: 175px;`
-
     `margin: 0;`
-
     `border: 10px solid red;`
-
 `}`
 
 ## Add a link to your pull request on your wiki page. Write who you assigned as a reviewer.
