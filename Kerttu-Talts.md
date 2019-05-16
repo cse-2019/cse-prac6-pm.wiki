@@ -10,3 +10,6 @@ https://github.com/cse-2019/cse-prac6-pm/pull/46
 
 ## Write who you assigned as a reviewer.
 Martin Jürgel (martinj5)
+
+## Add the link to your wiki page in the description
+Review issue #13 solution https://github.com/cse-2019/cse-prac6-pm/issues/48
