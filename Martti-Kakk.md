@@ -7,3 +7,5 @@
 **I just deleted it**
 
 ### Add a link to your pull request on your wiki page. Write who you assigned as a reviewer.
+Assigned: Stopa  
+[Pull request](https://github.com/cse-2019/cse-prac6-pm/pull/54) 
