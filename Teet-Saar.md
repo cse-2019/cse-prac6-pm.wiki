@@ -1,1 +1,1 @@
--
+The issue I picked was titled "Uncomment javascript", it's ID is #7. It requires me to remove the "//" from scripts.js.
