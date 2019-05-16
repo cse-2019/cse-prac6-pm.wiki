@@ -18,3 +18,4 @@ Other pages:
 * [Teet Saar](https://github.com/cse-2019/cse-prac6-pm/wiki/Teet-Saar)
 * [Martti Kakk](https://github.com/cse-2019/cse-prac6-pm/wiki/Martti-Kakk)
 * [Hanna Tagen](https://github.com/cse-2019/cse-prac6-pm/wiki/Hanna-Tagen)
+* [Hain Zuppur](https://github.com/cse-2019/cse-prac6-pm/wiki/Hain-Zuppur)
