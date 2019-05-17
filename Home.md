@@ -20,3 +20,4 @@ Other pages:
 * [Hanna Tagen](https://github.com/cse-2019/cse-prac6-pm/wiki/Hanna-Tagen)
 * [Hain Zuppur](https://github.com/cse-2019/cse-prac6-pm/wiki/Hain-Zuppur)
 * [Anders Nõu](https://github.com/cse-2019/cse-prac6-pm/wiki/Anders-N%C3%B5u)
+* [Aleksander Tamme](https://github.com/cse-2019/cse-prac6-pm/wiki/Aleksander-Tamme)
