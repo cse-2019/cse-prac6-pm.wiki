@@ -25,4 +25,4 @@ Other pages:
 * [Anneli Klamas](https://github.com/cse-2019/cse-prac6-pm/wiki/Anneli-Klamas)
 * [Rebekka Breedis](https://github.com/cse-2019/cse-prac6-pm/wiki/Rebekka-Breedis)
 * [Peeter Vahe](https://github.com/cse-2019/cse-prac6-pm/wiki/Peeter-Vahe)
-* [Johanna Angela Bremen] (https://github.com/cse-2019/cse-prac6-pm/wiki/Johanna-Angela-Bremen)
+* [Johanna Angela Bremen](https://github.com/cse-2019/cse-prac6-pm/wiki/Johanna-Angela-Bremen)
