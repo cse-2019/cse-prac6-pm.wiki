@@ -23,3 +23,4 @@ Other pages:
 * [Aleksander Tamme](https://github.com/cse-2019/cse-prac6-pm/wiki/Aleksander-Tamme)
 * [Enrih Sinilaid](https://github.com/cse-2019/cse-prac6-pm/wiki/Enrih-Sinilaid)
 * [Anneli Klamas](https://github.com/cse-2019/cse-prac6-pm/wiki/Anneli-Klamas)
+* [Rebekka Breedis](https://github.com/cse-2019/cse-prac6-pm/wiki/Rebekka-Breedis)
