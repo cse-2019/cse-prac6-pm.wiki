@@ -1,1 +1,1 @@
-1) #23 ## As a <visitor>, I want to <see full list of tools> to <know what was covered in the lesson>
+1) #23 As a visitor, I want to see full list of tools to know what was covered in the lesson:
