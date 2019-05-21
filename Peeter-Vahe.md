@@ -4,4 +4,4 @@ in style.css, change the padding property of .button from 10px to 18px
 I changed it by using notepad++ and deleting the 10px and replacing it with 18px
 
 [https://github.com/cse-2019/cse-prac6-pm/pull/79](https://github.com/cse-2019/cse-prac6-pm/pull/79)
-I assigned Stopa as my reviewer
+I assigned Teet Saar as my reviewer
