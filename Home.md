@@ -26,3 +26,4 @@ Other pages:
 * [Rebekka Breedis](https://github.com/cse-2019/cse-prac6-pm/wiki/Rebekka-Breedis)
 * [Peeter Vahe](https://github.com/cse-2019/cse-prac6-pm/wiki/Peeter-Vahe)
 * [Johanna Angela Bremen](https://github.com/cse-2019/cse-prac6-pm/wiki/Johanna-Angela-Bremen)
+* [Hannes Saariste](https://github.com/cse-2019/cse-prac6-pm/wiki/Hannes-Saariste)
